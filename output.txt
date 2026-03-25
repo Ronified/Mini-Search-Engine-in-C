@@ -1,0 +1,111 @@
+
+==== Mini Search Engine ====
+1. Index Files from Directory
+2. Search Single Keyword (Exact or Prefix)
+3. Search Multiple Keywords (AND/OR)
+4. Save Index to File
+5. Load Index from File
+6. Exit
+Enter your choice: 
+Enter directory path to index: Scanning directory: test_data
+  Indexing file1.txt...
+  Indexing file2.txt...
+  Indexing file3.txt...
+Successfully indexed 3 files.
+
+==== Mini Search Engine ====
+1. Index Files from Directory
+2. Search Single Keyword (Exact or Prefix)
+3. Search Multiple Keywords (AND/OR)
+4. Save Index to File
+5. Load Index from File
+6. Exit
+Enter your choice: 
+Enter keyword to search: 1. Exact Match
+2. Prefix Match
+Choose search type (1/2): 
+--- Search Results (3 files found) ---
+1. file2.txt -> 5 matches
+2. file1.txt -> 2 matches
+3. file3.txt -> 2 matches
+--------------------------------------
+
+==== Mini Search Engine ====
+1. Index Files from Directory
+2. Search Single Keyword (Exact or Prefix)
+3. Search Multiple Keywords (AND/OR)
+4. Save Index to File
+5. Load Index from File
+6. Exit
+Enter your choice: 
+Enter keyword to search: 1. Exact Match
+2. Prefix Match
+Choose search type (1/2): 
+--- Search Results (3 files found) ---
+1. file1.txt -> 3 matches
+2. file3.txt -> 1 matches
+3. file2.txt -> 1 matches
+--------------------------------------
+
+==== Mini Search Engine ====
+1. Index Files from Directory
+2. Search Single Keyword (Exact or Prefix)
+3. Search Multiple Keywords (AND/OR)
+4. Save Index to File
+5. Load Index from File
+6. Exit
+Enter your choice: 
+Enter keyword to search: 1. Exact Match
+2. Prefix Match
+Choose search type (1/2): 
+--- Search Results (2 files found) ---
+1. file1.txt -> 2 matches
+2. file3.txt -> 1 matches
+--------------------------------------
+
+==== Mini Search Engine ====
+1. Index Files from Directory
+2. Search Single Keyword (Exact or Prefix)
+3. Search Multiple Keywords (AND/OR)
+4. Save Index to File
+5. Load Index from File
+6. Exit
+Enter your choice: 
+Enter keywords separated by space (end with type END): 1. AND (All words must be present)
+2. OR (Any word can be present)
+Choose logic (1/2): 
+--- Search Results (3 files found) ---
+1. file2.txt -> 6 matches
+2. file1.txt -> 5 matches
+3. file3.txt -> 3 matches
+--------------------------------------
+
+==== Mini Search Engine ====
+1. Index Files from Directory
+2. Search Single Keyword (Exact or Prefix)
+3. Search Multiple Keywords (AND/OR)
+4. Save Index to File
+5. Load Index from File
+6. Exit
+Enter your choice: 
+Enter file path to save index (e.g., index.dat): Index successfully saved to index.dat
+
+==== Mini Search Engine ====
+1. Index Files from Directory
+2. Search Single Keyword (Exact or Prefix)
+3. Search Multiple Keywords (AND/OR)
+4. Save Index to File
+5. Load Index from File
+6. Exit
+Enter your choice: 
+Enter file path to load index (e.g., index.dat): Index successfully loaded from index.dat
+
+==== Mini Search Engine ====
+1. Index Files from Directory
+2. Search Single Keyword (Exact or Prefix)
+3. Search Multiple Keywords (AND/OR)
+4. Save Index to File
+5. Load Index from File
+6. Exit
+Enter your choice: 
+Exiting... Freeing memory.

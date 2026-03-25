@@ -1,0 +1,3 @@
+The quick brown fox jumps over the lazy dog.
+The dog is not as quick as the fox, but the dog is smart.
+Data is everywhere. Data can be quick or slow.

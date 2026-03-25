@@ -1,0 +1,3 @@
+Data science and data engineering deal with large amounts of data.
+Machine learning uses data to train models.
+Quick machine learning models use a lot of data.
